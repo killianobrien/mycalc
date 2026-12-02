@@ -1456,7 +1456,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "6.5",
   "title": "Techniques of anti-differentation",
-  "body": " Techniques of anti-differentation  See Chapter 6 of the APEX Caclulus textbook.  "
+  "body": " Techniques of anti-differentation  See Chapter 6 of the APEX Calculus textbook.  "
 },
 {
   "id": "backmatter-2",
