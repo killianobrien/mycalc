@@ -263,16 +263,13 @@
               See lecture.
             </p>
           </solution>
-        </example>
-
-        
+        </example>  
       </subsection>
+    
   </section>
 
 
-
-
-    <!-- <section xml:id="sec-FTC">
+    <section xml:id="sec-FTC">
       <title>The Fundamental Theorem of Calculus</title>
       <theorem xml:id="thm-FTC">
 				<title>The Fundamental Theorem of Calculus</title>
@@ -284,5 +281,5 @@
 			</p>
 				</statement>
 			</theorem>
-      </section> -->
+      </section>
 </chapter>
