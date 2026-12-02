@@ -267,19 +267,70 @@
       </subsection>
     
   </section>
-
-
-    <section xml:id="sec-FTC">
+  <section xml:id="sec-FTC">
+    <p>
+      We have now seen two concepts introduced under the heading of <em>integration,</em>namely
+      <ol>
+        <li>
+          <p>
+            <em>The anti-derivative</em>. Given a function <m>f(x)</m> an anti-derivative/indefinite integral for <m>f(x)</m> is a function <m>F(x)</m> satisfying 
+            <me>F'(x) = f(x).</me>
+            We wrote <m>\int f(x) \, dx</m> for the (set of) anti-derivatives of <m>f</m>, 
+            <me>\int f(x) \, dx = F(x) + C,</me>
+            where <m>C</m> is an arbitray real constant.  
+          </p>
+        </li>
+        <li>
+          <p>
+            The <em>definite integral</em>, meaning the signed area between the graph of the function <m>f(x)</m> and the <m>x-</m>axis. Formally, we defined thiese and evaluated some initial examples using the concept of <em>Riemannian integration</em>, approximating the area with a series of rectangles and taking the limit of this construction as the number of rectangles tended to infinity and their widths tended to zero.
+          </p>
+        </li>
+      </ol>
+      </p>
+      <p>
+        At first sight, these two concepts seem unrelated (beyond going under the same name of integration!). However they are intimately connected as described in the <xref ref="thm-FTC"/>.
+      </p>
       <title>The Fundamental Theorem of Calculus</title>
       <theorem xml:id="thm-FTC">
 				<title>The Fundamental Theorem of Calculus</title>
-				
-				
 				<statement>
-					<p>
-				The statement.
-			</p>
+          <p>
+            <ol>
+              <li>
+                <p>
+                  Consider a function <m>f</m> and the definite integral
+                  <me>F(x) = \int_a^x f(t) \, dt ,</me>
+                  where <m>x \gt a</m>, the definite integral being defined via Riemannian integration. Then this function <m>F(x)</m> is an anti-derivative of <m>f(x)</m>, i.e.
+                  <me>F'(x) = f(x).</me>
+                </p>
+              </li>
+              <li>
+                <p>
+                  Let <m>f(x)</m> be a function with anti-derivative <m>F(x)</m>, then the definite integral of <m>f(x)</m> can be evaluated by the formula 
+                  <me>\int_a^b f(x) \, dx = F(b) - F(a)</me>
+                </p>
+              </li>
+            </ol>
+          </p>
 				</statement>
 			</theorem>
+      <p>
+        The Fundamental Theorem of Calculus (FTC) comes in two parts as shown. Part 2 is the one that we will typically use as a technique for evaluating definite integrals in future, i.e. obtain an anti-derivative <m>F(x)</m> for <m>f(x)</m> and evaluate it at the end-points of the interval of integration and compute the difference to obtain the definite integral. 
+      </p>
+      <p>
+        To justify the theorem we shall give an argument for the result in Part 2, that makes use of the linear approximation with error formulation of the derivative that we discussed in <xref ref="sec-diff-derivprops"/>.
+      </p>
+      <proof>
+        <p>
+         See notes within the lecture. 
+        </p>
+      </proof>
+      </section>
+
+      <section xml:id="sec-tech-antid">
+        <title>Techniques of anti-differentation</title>
+        <p>
+          See <url href="https://killianobrien.github.io/apex/output/html/chapter_anti_tech.html">Chapter 6</url> of the APEX Caclulus textbook. 
+          </p>
       </section>
 </chapter>

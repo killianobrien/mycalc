@@ -1423,6 +1423,42 @@ var ptx_lunr_docs = [
   "body": "  Use the Riemann integral to compute the definite integral ,     See lecture.   "
 },
 {
+  "id": "sec-FTC",
+  "level": "1",
+  "url": "sec-FTC.html",
+  "type": "Section",
+  "number": "6.4",
+  "title": "The Fundamental Theorem of Calculus",
+  "body": " We have now seen two concepts introduced under the heading of integration, namely    The anti-derivative . Given a function an anti-derivative\/indefinite integral for is a function satisfying We wrote for the (set of) anti-derivatives of , where is an arbitray real constant.    The definite integral , meaning the signed area between the graph of the function and the axis. Formally, we defined thiese and evaluated some initial examples using the concept of Riemannian integration , approximating the area with a series of rectangles and taking the limit of this construction as the number of rectangles tended to infinity and their widths tended to zero.     At first sight, these two concepts seem unrelated (beyond going under the same name of integration!). However they are intimately connected as described in the .  The Fundamental Theorem of Calculus   The Fundamental Theorem of Calculus      Consider a function and the definite integral where , the definite integral being defined via Riemannian integration. Then this function is an anti-derivative of , i.e.     Let be a function with anti-derivative , then the definite integral of can be evaluated by the formula        The Fundamental Theorem of Calculus (FTC) comes in two parts as shown. Part 2 is the one that we will typically use as a technique for evaluating definite integrals in future, i.e. obtain an anti-derivative for and evaluate it at the end-points of the interval of integration and compute the difference to obtain the definite integral.  To justify the theorem we shall give an argument for the result in Part 2, that makes use of the linear approximation with error formulation of the derivative that we discussed in .   See notes within the lecture.   "
+},
+{
+  "id": "thm-FTC",
+  "level": "2",
+  "url": "sec-FTC.html#thm-FTC",
+  "type": "Theorem",
+  "number": "6.4.1",
+  "title": "The Fundamental Theorem of Calculus.",
+  "body": " The Fundamental Theorem of Calculus      Consider a function and the definite integral where , the definite integral being defined via Riemannian integration. Then this function is an anti-derivative of , i.e.     Let be a function with anti-derivative , then the definite integral of can be evaluated by the formula       "
+},
+{
+  "id": "sec-FTC-7",
+  "level": "2",
+  "url": "sec-FTC.html#sec-FTC-7",
+  "type": "Proof",
+  "number": "6.4.1",
+  "title": "",
+  "body": " See notes within the lecture.  "
+},
+{
+  "id": "sec-tech-antid",
+  "level": "1",
+  "url": "sec-tech-antid.html",
+  "type": "Section",
+  "number": "6.5",
+  "title": "Techniques of anti-differentation",
+  "body": " Techniques of anti-differentation  See Chapter 6 of the APEX Caclulus textbook.  "
+},
+{
   "id": "backmatter-2",
   "level": "1",
   "url": "backmatter-2.html",
